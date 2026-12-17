@@ -1,2 +1,1 @@
-# Pokemon-TCG-Progression
-Opening i Kolekcja
+# PokeTCG-Progression-Paczki-Deck-Gra
