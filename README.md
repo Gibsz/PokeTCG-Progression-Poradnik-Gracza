@@ -1,1 +1,2 @@
-# Pokemon-TCG-Progression-
+# Pokemon-TCG-Progression
+Opening i Kolekcja
