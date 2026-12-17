@@ -1,1 +1,1 @@
-# PokeTCG-Progression-Paczki-Deck-Gra
+# PokeTCG-Progression-Poradnik-Gracza
